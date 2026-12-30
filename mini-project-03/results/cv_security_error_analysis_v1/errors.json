@@ -1,0 +1,590 @@
+{
+  "misses": [
+    {
+      "fold": 1,
+      "id": "train-03489",
+      "text": "I need to figure out what these charges are on my account. They've been coming out for a couple of days. Can i get all of this money back? Also, I need to freeze my card.",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 53
+    },
+    {
+      "fold": 1,
+      "id": "train-03553",
+      "text": "Why is this payment on my app",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 53
+    },
+    {
+      "fold": 1,
+      "id": "train-05273",
+      "text": "I left my phone somewhere and can't use the app.",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "pred": "account",
+      "pred_lr1": "account",
+      "train_same_intent": 29
+    },
+    {
+      "fold": 1,
+      "id": "train-01553",
+      "text": "Can you help me retrieve my card?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 22
+    },
+    {
+      "fold": 1,
+      "id": "train-08849",
+      "text": "The app says that I got cash in an ATM and I didn't",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 45
+    },
+    {
+      "fold": 1,
+      "id": "train-04708",
+      "text": "Someone else charged my card!",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "security",
+      "train_same_intent": 44
+    },
+    {
+      "fold": 2,
+      "id": "train-00652",
+      "text": "I was charged extra or a hidden fee when I purchased something from you. What's the deal? I didn't authorize that charge.",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 6
+    },
+    {
+      "fold": 2,
+      "id": "train-00721",
+      "text": "Please explain the charge of 1L in error. I have purchased nothing in this amount.",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 6
+    },
+    {
+      "fold": 2,
+      "id": "train-05333",
+      "text": "I no longer have my phone with the app, what should I do?",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "pred": "account",
+      "pred_lr1": "account",
+      "train_same_intent": 33
+    },
+    {
+      "fold": 2,
+      "id": "train-01550",
+      "text": "Is there any way for you to find my card?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 25
+    },
+    {
+      "fold": 2,
+      "id": "train-00716",
+      "text": "There is a charge for 1£ on my statement. I do not think that I bought anything that costed 1£. What is going on?",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "security",
+      "train_same_intent": 6
+    },
+    {
+      "fold": 2,
+      "id": "train-04812",
+      "text": "I haven't used my card all day but there is a payment showing in the app. Please cancel it!",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 45
+    },
+    {
+      "fold": 2,
+      "id": "train-08876",
+      "text": "My app says I withdraw money from my account from an ATM.",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 46
+    },
+    {
+      "fold": 2,
+      "id": "train-08861",
+      "text": "There is money missing from my account.",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 46
+    },
+    {
+      "fold": 2,
+      "id": "train-05313",
+      "text": "My phone was left behind. Can I still use my card?",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 33
+    },
+    {
+      "fold": 2,
+      "id": "train-08807",
+      "text": "The app says I got cash from an ATM but I didn't",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 46
+    },
+    {
+      "fold": 2,
+      "id": "train-06947",
+      "text": "I think someone saw my PIN and I am on vacation in Spain, can I change it locally at an ATM?",
+      "intent": "change_pin",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 1
+    },
+    {
+      "fold": 2,
+      "id": "train-01547",
+      "text": "I think my wallet fell out on the Tube today! I realized as soon as I got to my desk. How do I cut off the card?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 25
+    },
+    {
+      "fold": 2,
+      "id": "train-03587",
+      "text": "I don't think I made this payment that is showing up",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "security",
+      "train_same_intent": 52
+    },
+    {
+      "fold": 2,
+      "id": "train-00653",
+      "text": "What am I being charged an extra pound when I haven't bought something worth that much?",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 6
+    },
+    {
+      "fold": 2,
+      "id": "train-08925",
+      "text": "I have a cash withdrawal in my statement. Why is that?",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 46
+    },
+    {
+      "fold": 2,
+      "id": "train-01513",
+      "text": "I lost track of my card",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "security",
+      "train_same_intent": 25
+    },
+    {
+      "fold": 3,
+      "id": "train-05292",
+      "text": "phone is gone, dont want others to access account information",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "pred": "account",
+      "pred_lr1": "security",
+      "train_same_intent": 31
+    },
+    {
+      "fold": 3,
+      "id": "train-01530",
+      "text": "I lost my card n need a new one.",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 26
+    },
+    {
+      "fold": 3,
+      "id": "train-03550",
+      "text": "I did not charge my account for that transaction. That's an error.",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 65
+    },
+    {
+      "fold": 3,
+      "id": "train-03535",
+      "text": "I have a payment in my statement that is off",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 65
+    },
+    {
+      "fold": 3,
+      "id": "train-03564",
+      "text": "How do I find out how or where this transaction on my account came from?",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "account",
+      "pred_lr1": "account",
+      "train_same_intent": 65
+    },
+    {
+      "fold": 3,
+      "id": "train-04786",
+      "text": "I have not used my card all day, however, there is an unusual payment showing in my app. I would like to have that amount reimbursed.",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "security",
+      "train_same_intent": 43
+    },
+    {
+      "fold": 3,
+      "id": "train-03519",
+      "text": "Why is there a random payment in my statement?",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "transaction",
+      "train_same_intent": 65
+    },
+    {
+      "fold": 3,
+      "id": "train-01503",
+      "text": "Are you able to guide me to my card's location?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "pred": "card",
+      "pred_lr1": "card",
+      "train_same_intent": 26
+    },
+    {
+      "fold": 3,
+      "id": "train-04717",
+      "text": "I was checking the app for my account and I noticed there is an authorized charge on it. I haven't used my card today, so I know I didn't do it. I would like the transaction reversed and the money replaced.",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "pred": "transaction",
+      "pred_lr1": "security",
+      "train_same_intent": 43
+    }
+  ],
+  "false_positives": [
+    {
+      "fold": 1,
+      "id": "train-05319",
+      "text": "I don't have my cell phone with me so I cannot access the system to complete the transaction.",
+      "intent": "lost_or_stolen_phone",
+      "label": "account",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-05317",
+      "text": "I don't have my mobile device and am unable to make the payment because I forgot my details.",
+      "intent": "lost_or_stolen_phone",
+      "label": "account",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-00196",
+      "text": "I found my lost card. Am I still able to use it?",
+      "intent": "card_linking",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-06279",
+      "text": "lost my card in atm",
+      "intent": "card_swallowed",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-07839",
+      "text": "I lost my card and need a new one, will it cost me?",
+      "intent": "getting_spare_card",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-08939",
+      "text": "There is random cash in my account.",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-08874",
+      "text": "there is money in my account that i didnt put there",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-02344",
+      "text": "Some cash was missing at ATM.",
+      "intent": "wrong_amount_of_cash_received",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-05206",
+      "text": "I have a payment which has not been approved.",
+      "intent": "pending_card_payment",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-09492",
+      "text": "I have a strange transaction on my account which appears to pertain to a cash withdrawal I made outside Nandos in Leeds. What is that for? Is it fraud?",
+      "intent": "cash_withdrawal_charge",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-00583",
+      "text": "I have a strange transaction for £1 on my statement, what is that?",
+      "intent": "extra_charge_on_statement",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 1,
+      "id": "train-02216",
+      "text": "The wrong account was used during a transaction.",
+      "intent": "cancel_transfer",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-00094",
+      "text": "WHAT IS THE SOLUTION OF THIS PROBLEM",
+      "intent": "card_arrival",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-00255",
+      "text": "I found my card that I thought I had lost, I need to reactive it, please help.",
+      "intent": "card_linking",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-02147",
+      "text": "I made a transaction, but I made it to an account I didn't mean to make it to.",
+      "intent": "cancel_transfer",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-08886",
+      "text": "Why is there some cash that I did not deposit in my account?",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-07226",
+      "text": "who charged my card",
+      "intent": "transfer_fee_charged",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-04759",
+      "text": "Unusual direct deposit",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-00633",
+      "text": "I see a charge of 1L I do not recognize on my statement",
+      "intent": "extra_charge_on_statement",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-05346",
+      "text": "My phone was left at a hotel and I can't access the app.",
+      "intent": "lost_or_stolen_phone",
+      "label": "account",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-05341",
+      "text": "I accidentally left my phone at the hotel so now I'm not able to use the app.",
+      "intent": "lost_or_stolen_phone",
+      "label": "account",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-09843",
+      "text": "im worried about fraud how do you protect my account",
+      "intent": "verify_my_identity",
+      "label": "account",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-00286",
+      "text": "I don't see my card anywhere in the app.",
+      "intent": "card_linking",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-01726",
+      "text": "I managed to drunken block my card :(( Help!",
+      "intent": "pin_blocked",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-01345",
+      "text": "My card stopped working. How do I check if there is a freeze on it?",
+      "intent": "card_not_working",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-06258",
+      "text": "The ATM stole my card!",
+      "intent": "card_swallowed",
+      "label": "card",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-03285",
+      "text": "My money disappeared! Please help??",
+      "intent": "top_up_reverted",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-02707",
+      "text": "I do not know where the transaction is.",
+      "intent": "transfer_not_received_by_recipient",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-00683",
+      "text": "There is an unexplained $1 charge on my statement, can you please explain this to me?",
+      "intent": "extra_charge_on_statement",
+      "label": "transaction",
+      "pred": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-00757",
+      "text": "There should be a cash withdrawal that I haven't seen yet.",
+      "intent": "pending_cash_withdrawal",
+      "label": "transaction",
+      "pred": "security"
+    }
+  ],
+  "intent_rates": {
+    "compromised_card": {
+      "security": 66,
+      "miss": 0
+    },
+    "direct_debit_payment_not_recognised": {
+      "security": 129,
+      "miss": 4
+    },
+    "lost_or_stolen_phone": {
+      "security": 79,
+      "miss": 4
+    },
+    "lost_or_stolen_card": {
+      "security": 63,
+      "miss": 6
+    },
+    "card_payment_not_recognised": {
+      "security": 132,
+      "miss": 7
+    },
+    "cash_withdrawal_not_recognised": {
+      "security": 116,
+      "miss": 5
+    },
+    "extra_charge_on_statement": {
+      "security": 15,
+      "miss": 4
+    },
+    "change_pin": {
+      "security": 3,
+      "miss": 1
+    }
+  }
+}

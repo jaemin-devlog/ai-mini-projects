@@ -1,0 +1,9 @@
+{
+  "selected": "기존 results/practice/R2_e3",
+  "reason": "사전 계획에 따라 새 경계 보강 3에폭은 누락 5/144, 오경보 6/1843, 일반 정확도 98.16%로 누락 4건 이하와 일반 정확도 98.37% 이상을 충족하지 못했다. 기존 R2_e3는 누락 4/144, 오경보 7/1843, 일반 정확도 98.37%, 형식 오류 0건, 최대 9.708GiB로 업무 기준을 충족하여 선택한다. R1_e2는 누락 4건과 오경보 3건이지만 일반 정확도 97.56%와 형식 오류 1건이다. 같은 검증셋을 반복 사용한 한계가 있다.",
+  "validation_sha256": "3a9f61dd0ceec125b6803c2afc46ab9def4a5389a84543844b8280efb460727a",
+  "weights_sha256": "4055af37c4b5a0f88f616e433d380f1a90ff221e0b4e1622724a5dbd6f9166d5",
+  "new_candidate": "results/final_boundary_v1/R2_e3",
+  "new_validation_sha256": "f8629c663681e81f5604180210b337c32dd8f9a82ae4f271fb1a8424e465f555",
+  "plan": "results/final_boundary_v1/plan.json"
+}

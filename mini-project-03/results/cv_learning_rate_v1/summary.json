@@ -1,0 +1,105 @@
+{
+  "metrics": {
+    "lr_0002": {
+      "n": 7877,
+      "correct": 7729,
+      "security_n": 603,
+      "missed": 31,
+      "general_n": 7274,
+      "false_security": 30,
+      "general_correct": 7157,
+      "invalid": 2,
+      "accuracy_pct": 98.12111209851466,
+      "miss_pct": 5.140961857379768,
+      "false_pct": 0.41242782513060217,
+      "general_pct": 98.39153148199065,
+      "meets_aggregate_goals": true,
+      "folds": [
+        {
+          "n": 2626,
+          "security_n": 201,
+          "missed": 6,
+          "general_n": 2425,
+          "false_security": 12,
+          "general_correct": 2386,
+          "general_pct": 98.3917525773196,
+          "invalid": 1,
+          "run_peak_bytes": 10785746432
+        },
+        {
+          "n": 2626,
+          "security_n": 201,
+          "missed": 16,
+          "general_n": 2425,
+          "false_security": 7,
+          "general_correct": 2384,
+          "general_pct": 98.30927835051547,
+          "invalid": 1,
+          "run_peak_bytes": 10704003072
+        },
+        {
+          "n": 2625,
+          "security_n": 201,
+          "missed": 9,
+          "general_n": 2424,
+          "false_security": 11,
+          "general_correct": 2387,
+          "general_pct": 98.47359735973598,
+          "invalid": 0,
+          "run_peak_bytes": 10270533632
+        }
+      ]
+    },
+    "lr_0001": {
+      "n": 7877,
+      "correct": 7711,
+      "security_n": 603,
+      "missed": 37,
+      "general_n": 7274,
+      "false_security": 36,
+      "general_correct": 7145,
+      "invalid": 0,
+      "accuracy_pct": 97.89259870509078,
+      "miss_pct": 6.135986733001658,
+      "false_pct": 0.4949133901567226,
+      "general_pct": 98.22656035193842,
+      "meets_aggregate_goals": false,
+      "folds": [
+        {
+          "n": 2626,
+          "security_n": 201,
+          "missed": 9,
+          "general_n": 2425,
+          "false_security": 14,
+          "general_correct": 2376,
+          "general_pct": 97.97938144329896,
+          "invalid": 0,
+          "run_peak_bytes": 10785746432
+        },
+        {
+          "n": 2626,
+          "security_n": 201,
+          "missed": 17,
+          "general_n": 2425,
+          "false_security": 10,
+          "general_correct": 2385,
+          "general_pct": 98.35051546391753,
+          "invalid": 0,
+          "run_peak_bytes": 10704003072
+        },
+        {
+          "n": 2625,
+          "security_n": 201,
+          "missed": 11,
+          "general_n": 2424,
+          "false_security": 12,
+          "general_correct": 2384,
+          "general_pct": 98.34983498349835,
+          "invalid": 0,
+          "run_peak_bytes": 10270533632
+        }
+      ]
+    }
+  },
+  "preferred": "lr_0002"
+}

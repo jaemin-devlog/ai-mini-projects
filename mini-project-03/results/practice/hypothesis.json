@@ -1,0 +1,21 @@
+{
+  "reference": "R1_e2",
+  "comparison": "R2_e2",
+  "hypothesis": "낮은 학습률이 보안 누락을 줄이고 일반 분류를 안정화하는지 확인한다.",
+  "success": "보안 누락 4건 미만, 오경보 22건 이하, 일반 정답 1788건 이상, GPU 13GiB 이하",
+  "controls": "학습 문항 3000건, 프롬프트, 시드, 에폭, 배치와 LoRA 설정을 유지한다.",
+  "changes": {
+    "added": 0,
+    "removed": 0,
+    "relabeled": 0,
+    "order_changed": false
+  },
+  "settings": {
+    "lr": [
+      0.0002,
+      0.0001
+    ]
+  },
+  "train2": "005a03f381296d24354dc7f728701f26a6c256ce4ceaff42f6ad040f3a083ec3",
+  "distilled": false
+}

@@ -1,0 +1,490 @@
+{
+  "baseline": {
+    "n": 7877,
+    "security_n": 603,
+    "miss": 31,
+    "general_n": 7274,
+    "fp": 30,
+    "general_correct": 7157,
+    "correct": 7729,
+    "invalid": 2,
+    "miss_pct": 5.140961857379768,
+    "fp_pct": 0.41242782513060217,
+    "general_acc_pct": 98.39153148199065,
+    "accuracy_pct": 98.12111209851466
+  },
+  "enhanced": {
+    "n": 7877,
+    "security_n": 603,
+    "miss": 21,
+    "general_n": 7274,
+    "fp": 34,
+    "general_correct": 7153,
+    "correct": 7735,
+    "invalid": 0,
+    "miss_pct": 3.482587064676617,
+    "fp_pct": 0.4674182018146824,
+    "general_acc_pct": 98.33654110530657,
+    "accuracy_pct": 98.19728322965597
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "baseline": {
+        "n": 2626,
+        "security_n": 201,
+        "miss": 6,
+        "general_n": 2425,
+        "fp": 12,
+        "general_correct": 2386,
+        "correct": 2581,
+        "invalid": 1,
+        "miss_pct": 2.985074626865672,
+        "fp_pct": 0.4948453608247423,
+        "general_acc_pct": 98.3917525773196,
+        "accuracy_pct": 98.28636709824829
+      },
+      "enhanced": {
+        "n": 2626,
+        "security_n": 201,
+        "miss": 6,
+        "general_n": 2425,
+        "fp": 15,
+        "general_correct": 2382,
+        "correct": 2577,
+        "invalid": 0,
+        "miss_pct": 2.985074626865672,
+        "fp_pct": 0.6185567010309279,
+        "general_acc_pct": 98.22680412371135,
+        "accuracy_pct": 98.13404417364814
+      },
+      "peak_gib": 9.969818115234375
+    },
+    {
+      "fold": 2,
+      "baseline": {
+        "n": 2626,
+        "security_n": 201,
+        "miss": 16,
+        "general_n": 2425,
+        "fp": 7,
+        "general_correct": 2384,
+        "correct": 2569,
+        "invalid": 1,
+        "miss_pct": 7.960199004975125,
+        "fp_pct": 0.28865979381443296,
+        "general_acc_pct": 98.30927835051547,
+        "accuracy_pct": 97.82939832444782
+      },
+      "enhanced": {
+        "n": 2626,
+        "security_n": 201,
+        "miss": 9,
+        "general_n": 2425,
+        "fp": 10,
+        "general_correct": 2384,
+        "correct": 2576,
+        "invalid": 0,
+        "miss_pct": 4.477611940298507,
+        "fp_pct": 0.41237113402061853,
+        "general_acc_pct": 98.30927835051547,
+        "accuracy_pct": 98.09596344249809
+      },
+      "peak_gib": 9.970756530761719
+    },
+    {
+      "fold": 3,
+      "baseline": {
+        "n": 2625,
+        "security_n": 201,
+        "miss": 9,
+        "general_n": 2424,
+        "fp": 11,
+        "general_correct": 2387,
+        "correct": 2579,
+        "invalid": 0,
+        "miss_pct": 4.477611940298507,
+        "fp_pct": 0.4537953795379538,
+        "general_acc_pct": 98.47359735973598,
+        "accuracy_pct": 98.24761904761905
+      },
+      "enhanced": {
+        "n": 2625,
+        "security_n": 201,
+        "miss": 6,
+        "general_n": 2424,
+        "fp": 9,
+        "general_correct": 2387,
+        "correct": 2582,
+        "invalid": 0,
+        "miss_pct": 2.985074626865672,
+        "fp_pct": 0.3712871287128713,
+        "general_acc_pct": 98.47359735973598,
+        "accuracy_pct": 98.36190476190477
+      },
+      "peak_gib": 9.402960777282715
+    }
+  ],
+  "security_transitions": {
+    "both_correct": 569,
+    "persistent": 18,
+    "new_miss": 3,
+    "repaired": 13
+  },
+  "intent_comparison": {
+    "compromised_card": {
+      "n": 66,
+      "baseline_miss": 0,
+      "enhanced_miss": 0
+    },
+    "direct_debit_payment_not_recognised": {
+      "n": 129,
+      "baseline_miss": 4,
+      "enhanced_miss": 2
+    },
+    "lost_or_stolen_phone": {
+      "n": 79,
+      "baseline_miss": 4,
+      "enhanced_miss": 2
+    },
+    "lost_or_stolen_card": {
+      "n": 63,
+      "baseline_miss": 6,
+      "enhanced_miss": 5
+    },
+    "card_payment_not_recognised": {
+      "n": 132,
+      "baseline_miss": 7,
+      "enhanced_miss": 5
+    },
+    "cash_withdrawal_not_recognised": {
+      "n": 116,
+      "baseline_miss": 5,
+      "enhanced_miss": 5
+    },
+    "extra_charge_on_statement": {
+      "n": 15,
+      "baseline_miss": 4,
+      "enhanced_miss": 2
+    },
+    "change_pin": {
+      "n": 3,
+      "baseline_miss": 1,
+      "enhanced_miss": 0
+    }
+  },
+  "success": true,
+  "remaining_misses": [
+    {
+      "fold": 1,
+      "id": "train-03489",
+      "text": "I need to figure out what these charges are on my account. They've been coming out for a couple of days. Can i get all of this money back? Also, I need to freeze my card.",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 1,
+      "id": "train-03553",
+      "text": "Why is this payment on my app",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 1,
+      "id": "train-05273",
+      "text": "I left my phone somewhere and can't use the app.",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "baseline": "account",
+      "enhanced": "account"
+    },
+    {
+      "fold": 1,
+      "id": "train-01553",
+      "text": "Can you help me retrieve my card?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "card"
+    },
+    {
+      "fold": 1,
+      "id": "train-08849",
+      "text": "The app says that I got cash in an ATM and I didn't",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 2,
+      "id": "train-00721",
+      "text": "Please explain the charge of 1L in error. I have purchased nothing in this amount.",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 2,
+      "id": "train-01550",
+      "text": "Is there any way for you to find my card?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "card"
+    },
+    {
+      "fold": 2,
+      "id": "train-04812",
+      "text": "I haven't used my card all day but there is a payment showing in the app. Please cancel it!",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 2,
+      "id": "train-08861",
+      "text": "There is money missing from my account.",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 2,
+      "id": "train-05313",
+      "text": "My phone was left behind. Can I still use my card?",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "card"
+    },
+    {
+      "fold": 2,
+      "id": "train-01547",
+      "text": "I think my wallet fell out on the Tube today! I realized as soon as I got to my desk. How do I cut off the card?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "card"
+    },
+    {
+      "fold": 2,
+      "id": "train-00653",
+      "text": "What am I being charged an extra pound when I haven't bought something worth that much?",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 2,
+      "id": "train-08925",
+      "text": "I have a cash withdrawal in my statement. Why is that?",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 3,
+      "id": "train-01530",
+      "text": "I lost my card n need a new one.",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "card"
+    },
+    {
+      "fold": 3,
+      "id": "train-03535",
+      "text": "I have a payment in my statement that is off",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 3,
+      "id": "train-03564",
+      "text": "How do I find out how or where this transaction on my account came from?",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "account",
+      "enhanced": "account"
+    },
+    {
+      "fold": 3,
+      "id": "train-03519",
+      "text": "Why is there a random payment in my statement?",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 3,
+      "id": "train-01503",
+      "text": "Are you able to guide me to my card's location?",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "card"
+    }
+  ],
+  "newly_missed": [
+    {
+      "fold": 1,
+      "id": "train-04652",
+      "text": "what is this charge on my card?",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "baseline": "security",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 2,
+      "id": "train-08850",
+      "text": "Please help me figure out the reason for the odd withdrawal amount from my account?",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "security",
+      "enhanced": "transaction"
+    },
+    {
+      "fold": 3,
+      "id": "train-08790",
+      "text": "Why do I see a random withdrawal in my app?",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "security",
+      "enhanced": "transaction"
+    }
+  ],
+  "repaired": [
+    {
+      "fold": 1,
+      "id": "train-04708",
+      "text": "Someone else charged my card!",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-00652",
+      "text": "I was charged extra or a hidden fee when I purchased something from you. What's the deal? I didn't authorize that charge.",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-05333",
+      "text": "I no longer have my phone with the app, what should I do?",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "baseline": "account",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-00716",
+      "text": "There is a charge for 1£ on my statement. I do not think that I bought anything that costed 1£. What is going on?",
+      "intent": "extra_charge_on_statement",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-08876",
+      "text": "My app says I withdraw money from my account from an ATM.",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-08807",
+      "text": "The app says I got cash from an ATM but I didn't",
+      "intent": "cash_withdrawal_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-06947",
+      "text": "I think someone saw my PIN and I am on vacation in Spain, can I change it locally at an ATM?",
+      "intent": "change_pin",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-03587",
+      "text": "I don't think I made this payment that is showing up",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 2,
+      "id": "train-01513",
+      "text": "I lost track of my card",
+      "intent": "lost_or_stolen_card",
+      "label": "security",
+      "baseline": "card",
+      "enhanced": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-05292",
+      "text": "phone is gone, dont want others to access account information",
+      "intent": "lost_or_stolen_phone",
+      "label": "security",
+      "baseline": "account",
+      "enhanced": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-03550",
+      "text": "I did not charge my account for that transaction. That's an error.",
+      "intent": "card_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-04786",
+      "text": "I have not used my card all day, however, there is an unusual payment showing in my app. I would like to have that amount reimbursed.",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    },
+    {
+      "fold": 3,
+      "id": "train-04717",
+      "text": "I was checking the app for my account and I noticed there is an authorized charge on it. I haven't used my card today, so I know I didn't do it. I would like the transaction reversed and the money replaced.",
+      "intent": "direct_debit_payment_not_recognised",
+      "label": "security",
+      "baseline": "transaction",
+      "enhanced": "security"
+    }
+  ],
+  "independent_test_used": false
+}

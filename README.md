@@ -25,6 +25,12 @@
 
 [NLP 노트북](mini-project-02/code/NLP_BERT_MiniProject_Student%20%281%29.ipynb) · [검색 흐름과 상세 결과](mini-project-02/docs/02_nlp_search_flow.md) · [데이터 분석](mini-project-02/docs/02_nlp_data_analysis.md) · [의사결정](mini-project-02/docs/ADR.md)
 
+## Mini Project 03 · 은행 고객 문의 분류
+
+Qwen2.5-0.5B에 LoRA를 적용해 보안, 카드, 금융 거래, 계정 문의를 분류했다. 검증 결과로 R2_e3을 확정한 뒤 독립 테스트에서 보안 누락 11/216건(5.09%), 일반 문의의 보안 오분류 16/2,844건(0.56%), 일반 문의 정확도 97.78%를 기록했다. 보안 누락률이 목표 6%에 가까워 사람의 검토와 모니터링을 전제로 시범 도입을 권고한다.
+
+[노트북](mini-project-03/code/SLM_Qwen_MiniProject.ipynb) · [데이터 분석](mini-project-03/docs/01_slm_data_analysis.md) · [모델 분석](mini-project-03/docs/01_slm_model_analysis.md) · [의사결정](mini-project-03/docs/ADR.md) · [프로젝트 안내](mini-project-03/README.md)
+
 ## 실행
 
-VS Code에서 노트북을 열고 Python 가상환경을 Jupyter 커널로 선택한 뒤 셀을 순서대로 실행한다. 프로젝트 01은 저장소 루트에서 `uv sync --locked`로 환경을 설치한다. 프로젝트 02는 노트북의 첫 셀에서 필요한 패키지를 확인한다.
+VS Code에서 노트북을 열고 Python 가상환경을 Jupyter 커널로 선택한 뒤 셀을 순서대로 실행한다. 프로젝트 01은 저장소 루트에서 `uv sync --locked`로 환경을 설치한다. 프로젝트 02는 노트북의 첫 셀에서 필요한 패키지를 확인한다. 프로젝트 03은 Linux GPU 환경에서 `mini-project-03/setup.sh`를 실행하고 안내에 따라 Jupyter 커널을 선택한다.

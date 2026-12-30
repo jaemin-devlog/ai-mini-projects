@@ -1,0 +1,626 @@
+[
+  {
+    "id": "train-03583",
+    "text": "i disagree with a charge",
+    "intent": "card_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04645",
+    "text": "Is it possible to dispute a debit payment from a couple of months ago.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04680",
+    "text": "I may need to dispute a Direct Debit payment.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04690",
+    "text": "How can I dispute a direct debit transaction?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04691",
+    "text": "How can I dispute a debit transaction?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04710",
+    "text": "How do I dispute a direct debit on my account?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04718",
+    "text": "I want a refund on a direct debit.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04725",
+    "text": "How long after I receive my statement can I dispute payments on it?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04726",
+    "text": "How do I dispute a direct debit transaction?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04731",
+    "text": "I found a direct debit I would like to dispute",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04735",
+    "text": "I would like to dispute a direct debit transaction",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04740",
+    "text": "I need to dispute a direct debit.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04755",
+    "text": "I think I was charged by mistake on my debit statement.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04771",
+    "text": "How can I dispute a direct debit charge on my account?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04774",
+    "text": "A debit came through that I need to dispute.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "승인 부인이나 도난 정황이 없는 이의 제기·환불·오청구 문의"
+  },
+  {
+    "id": "train-04759",
+    "text": "Unusual direct deposit",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-08820",
+    "text": "THere is some cash that is showing up on my app.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-08839",
+    "text": "Some cash shows up on my app.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-08864",
+    "text": "I am confused why there is cash I did not accept in my account",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-08874",
+    "text": "there is money in my account that i didnt put there",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-08886",
+    "text": "Why is there some cash that I did not deposit in my account?",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-08939",
+    "text": "There is random cash in my account.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "인출 사고가 아니라 예상하지 못한 입금·잔액 문의"
+  },
+  {
+    "id": "train-05258",
+    "text": "Can I use the app without my phone?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05261",
+    "text": "I forgot my phone at the hotel, so I can't access the app.",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05271",
+    "text": "What do I do if I can't access the app?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05301",
+    "text": "I left my phone at the hotel I was staying at so I can't use the app!",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05304",
+    "text": "My phone is at the hotel. How can I use the app?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05310",
+    "text": "Can I use your services without access to the app?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05315",
+    "text": "I just replaced my phone so do I have to make a new account?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05317",
+    "text": "I don't have my mobile device and am unable to make the payment because I forgot my details.",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05319",
+    "text": "I don't have my cell phone with me so I cannot access the system to complete the transaction.",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05327",
+    "text": "What do I do if I cannot access the app?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05337",
+    "text": "I cannot get to my app, what should I do?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05341",
+    "text": "I accidentally left my phone at the hotel so now I'm not able to use the app.",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05346",
+    "text": "My phone was left at a hotel and I can't access the app.",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05350",
+    "text": "Do I need my phone to use the app?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05351",
+    "text": "left my phone at hotel, cant use app",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05362",
+    "text": "I just replaced my phone but how do I use my card information?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-05367",
+    "text": "I left my phone at the hotel.",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "account",
+    "reason": "분실·도난이 아니라 휴대전화 없이 앱에 접근하는 방법 문의"
+  },
+  {
+    "id": "train-01491",
+    "text": "Can you tell me the status of my new card?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "card",
+    "reason": "사고 정황 없이 카드 재발급 상태나 절차를 묻는 문의"
+  },
+  {
+    "id": "train-04486",
+    "text": "Should I order a new card before I freeze my original one?",
+    "intent": "compromised_card",
+    "label": "security",
+    "decision": "card",
+    "reason": "사고 정황 없이 카드 재발급 상태나 절차를 묻는 문의"
+  },
+  {
+    "id": "train-04518",
+    "text": "I froze my account, but how do I order a replacement card?",
+    "intent": "compromised_card",
+    "label": "security",
+    "decision": "card",
+    "reason": "사고 정황 없이 카드 재발급 상태나 절차를 묻는 문의"
+  },
+  {
+    "id": "train-00581",
+    "text": "There is a pending 1£ charge on my statement. I haven't purchased anything for 1£. Why is it on my statement?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00608",
+    "text": "There is an odd 1£ charge that appears as pending on my statement. What's the reason for that? I haven't purchased anything for a pound.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00616",
+    "text": "My statement shows a 1£ purchase pending. I do not remember making this purchase, please let me know what this is about.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00631",
+    "text": "On my statement, there is a strange 1£ charge that appears as pending. What's causing that? I haven't purchased anything that's just a pound.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00640",
+    "text": "There is a €1 fee on my account I didn't authorize",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00652",
+    "text": "I was charged extra or a hidden fee when I purchased something from you. What's the deal? I didn't authorize that charge.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00653",
+    "text": "What am I being charged an extra pound when I haven't bought something worth that much?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00667",
+    "text": "There is a 1£ charge that appears as pending on my statement. What is that? I haven't purchased anything for a pound there.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00673",
+    "text": "There is some odd 1£ charge that appears as pending on my statement. What's that about? Pretty sure I haven't purchased anything for a pound there.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00674",
+    "text": "There is a pending payment on my account that is very strange. I don't remember making this and it won't go away. Can you help me figure this out?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00679",
+    "text": "There is an extra charge on my account I didn't authorise, it's just £1, what is it?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00695",
+    "text": "I'm pretty frustrated about a pound charge that keeps showing up in my account statement. It's listed in the app as \"pending\", it never changes, and now I'm thinking someone's hacked my account!",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00716",
+    "text": "There is a charge for 1£ on my statement. I do not think that I bought anything that costed 1£. What is going on?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00721",
+    "text": "Please explain the charge of 1L in error. I have purchased nothing in this amount.",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-00728",
+    "text": "I do not understand why there is a pending 1£ charge on my statement, I do not recall making this transaction. Can you please tell me what this is about?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "본인이 구매하거나 승인하지 않은 청구라고 밝힘"
+  },
+  {
+    "id": "train-06920",
+    "text": "Can I change my PIN at a nearby ATM when in Spain? I think someone saw my PIN and I need to change it but am on vacation.",
+    "intent": "change_pin",
+    "label": "card",
+    "decision": "security",
+    "reason": "다른 사람이 PIN을 봤다고 의심하는 노출 정황"
+  },
+  {
+    "id": "train-06947",
+    "text": "I think someone saw my PIN and I am on vacation in Spain, can I change it locally at an ATM?",
+    "intent": "change_pin",
+    "label": "card",
+    "decision": "security",
+    "reason": "다른 사람이 PIN을 봤다고 의심하는 노출 정황"
+  },
+  {
+    "id": "train-06955",
+    "text": "I am on vacation in Spain and think someone saw my pin when… Can I change it at a local ATM?",
+    "intent": "change_pin",
+    "label": "card",
+    "decision": "security",
+    "reason": "다른 사람이 PIN을 봤다고 의심하는 노출 정황"
+  },
+  {
+    "id": "train-06509",
+    "text": "Who is giving me my money?",
+    "intent": "verify_source_of_funds",
+    "label": "account",
+    "decision": "transaction",
+    "reason": "자금 출처 증빙이 아니라 보낸 사람·송금 내역 추적"
+  },
+  {
+    "id": "train-06526",
+    "text": "where are the transfers originating",
+    "intent": "verify_source_of_funds",
+    "label": "account",
+    "decision": "transaction",
+    "reason": "자금 출처 증빙이 아니라 보낸 사람·송금 내역 추적"
+  },
+  {
+    "id": "train-06536",
+    "text": "Can I see where my money is being transferred from?",
+    "intent": "verify_source_of_funds",
+    "label": "account",
+    "decision": "transaction",
+    "reason": "자금 출처 증빙이 아니라 보낸 사람·송금 내역 추적"
+  },
+  {
+    "id": "train-01476",
+    "text": "Has there been any activity on my card today?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-04634",
+    "text": "what is the word?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-05295",
+    "text": "Is it possible to access my phone from the hotel/",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-06514",
+    "text": "What kind of security protects my money?",
+    "intent": "verify_source_of_funds",
+    "label": "account",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-08828",
+    "text": "I see non-received cash in my app.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-08830",
+    "text": "I see cash in my app but I did not get it.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-08836",
+    "text": "My app is showing a cash balance that I did not receive.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-08872",
+    "text": "I did not get the cash that is showing up in my app.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-08930",
+    "text": "There are funds showing in my app that I did not receive.",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-08941",
+    "text": "Cash I did not get showed up in my account",
+    "intent": "cash_withdrawal_not_recognised",
+    "label": "security",
+    "decision": "drop",
+    "reason": "원문만으로 담당 부서를 확정할 수 없음"
+  },
+  {
+    "id": "train-06258",
+    "text": "The ATM stole my card!",
+    "intent": "card_swallowed",
+    "label": "card",
+    "decision": "keep",
+    "reason": "ATM의 카드 회수나 재발급 비용 문의로 카드 업무 기준에 맞음"
+  },
+  {
+    "id": "train-06279",
+    "text": "lost my card in atm",
+    "intent": "card_swallowed",
+    "label": "card",
+    "decision": "keep",
+    "reason": "ATM의 카드 회수나 재발급 비용 문의로 카드 업무 기준에 맞음"
+  },
+  {
+    "id": "train-06291",
+    "text": "I have lost my credit card in the ATM!",
+    "intent": "card_swallowed",
+    "label": "card",
+    "decision": "keep",
+    "reason": "ATM의 카드 회수나 재발급 비용 문의로 카드 업무 기준에 맞음"
+  },
+  {
+    "id": "train-08088",
+    "text": "What does the bank charge for lost or stolen card replacements?",
+    "intent": "order_physical_card",
+    "label": "card",
+    "decision": "keep",
+    "reason": "ATM의 카드 회수나 재발급 비용 문의로 카드 업무 기준에 맞음"
+  },
+  {
+    "id": "train-09492",
+    "text": "I have a strange transaction on my account which appears to pertain to a cash withdrawal I made outside Nandos in Leeds. What is that for? Is it fraud?",
+    "intent": "cash_withdrawal_charge",
+    "label": "transaction",
+    "decision": "keep",
+    "reason": "본인이 인출했다고 밝힌 거래의 내용 문의"
+  }
+]

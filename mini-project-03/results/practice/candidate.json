@@ -1,0 +1,35 @@
+{
+  "name": "R2_e3",
+  "epoch": 3,
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0001,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "adapter": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "weights_sha256": "4055af37c4b5a0f88f616e433d380f1a90ff221e0b4e1622724a5dbd6f9166d5",
+  "validation_sha256": "3a9f61dd0ceec125b6803c2afc46ab9def4a5389a84543844b8280efb460727a",
+  "measured_peak_gib": 9.708066940307617,
+  "prompt_id": "73de9567faec189c5d15139a39804a72a8c9d37e783406cdb0481f07c8ac1aa0",
+  "reason": "사전 계획에 따라 새 경계 보강 3에폭은 누락 5/144, 오경보 6/1843, 일반 정확도 98.16%로 누락 4건 이하와 일반 정확도 98.37% 이상을 충족하지 못했다. 기존 R2_e3는 누락 4/144, 오경보 7/1843, 일반 정확도 98.37%, 형식 오류 0건, 최대 9.708GiB로 업무 기준을 충족하여 선택한다. R1_e2는 누락 4건과 오경보 3건이지만 일반 정확도 97.56%와 형식 오류 1건이다. 같은 검증셋을 반복 사용한 한계가 있다.",
+  "when": "2026-12-30T08:01:40+00:00"
+}

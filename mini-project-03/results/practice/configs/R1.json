@@ -1,0 +1,47 @@
+{
+  "name": "R1",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0002,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "adapter": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You route bank customer inquiries to exactly one team.\n\nLabels\n- security: a lost or stolen card or phone, a suspected leak of card details or PIN, fraud, or a charge, payment or withdrawal the customer did not make, approve or recognize.\n- card: getting, delivering, activating or using a card, changing or unblocking a PIN, how to freeze a card in general, a card kept by an ATM.\n- transaction: payments, extra fees, double charges, refunds, transfers, tracing a sender or deposit, balance, top-ups, currency exchange.\n- account: managing or closing an account, identity verification, app or passcode access, proof of the source of funds.\n\nRules\n- If the inquiry describes a concrete security incident, choose security even when another label also fits.\n- Asking only why an extra fee was charged is transaction. Denying having made the purchase is security.\n- Asking only how to freeze a card is card. Reporting a theft or loss is security.\n\nAnswer with one JSON object and nothing else, for example {\"label\": \"card\"}"
+    },
+    {
+      "role": "user",
+      "content": "<inquiry>"
+    }
+  ],
+  "prompt_id": "73de9567faec189c5d15139a39804a72a8c9d37e783406cdb0481f07c8ac1aa0",
+  "train_digest": "005a03f381296d24354dc7f728701f26a6c256ce4ceaff42f6ad040f3a083ec3",
+  "n": 3000,
+  "distribution": {
+    "transaction": 1829,
+    "card": 616,
+    "account": 306,
+    "security": 249
+  }
+}
